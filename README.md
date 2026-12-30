@@ -78,3 +78,5 @@ Include your Blender and Python versions, the costume ID, the steps to reproduce
 ## Credits
 
 Uses [UnityPy](https://github.com/K0lb3/UnityPy), [Blender](https://www.blender.org/), NumPy and Pillow.
+
+**Disclaimer**: GPT-6 Dot assisted in creating this tool.
